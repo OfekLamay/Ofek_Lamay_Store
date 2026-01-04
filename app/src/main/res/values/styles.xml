@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="SelectableProductImage">
+        <item name="android:background">@drawable/border_selector</item>
+        <item name="android:padding">8dp</item> <!-- padding so the stroke is visible -->
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+    </style>
+</resources>

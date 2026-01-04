@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="items_count">
+        <item quantity="one">%d פריט</item>
+        <item quantity="two">%d פריטים</item>
+        <item quantity="other">%d פריטים</item>
+    </plurals>
+
+    <string name="third_string">זו האפליקציה הראשונה שלי!</string>
+    <string name="string3">בואו נתחיל!</string>
+    <string name="app_name">חנות למאי</string>
+    <string name="product_image_desc1">נעלי אייר ג\'ורדן מיד דגם באנד 2020, מידה 42 גברים</string>
+    <string name="product_image_desc2">נעלי אייר ג\'ורדן מיד דגם לבן שחור ורויאל, מידה 42 גברים</string>
+    <string name="product_image_desc3">נעלי אייר ג\'ורדן גבוה דגם רטרו שחור וכחול מרינה, מידה 42 גברים</string>
+    <string name="product_image_desc4">נעלי נייק אייר נמוכות דגם פלייניט וייפור ירוק, מידה 42 גברים</string>
+    <string name="product_image_desc5">נעלי נייק אייר דאנק גבוהות דגם לבן וכחול רויאל, מידה 42 גברים</string>
+    <string name="logo_description">לוגו החנות</string>
+    <string name="sample_product_title">מוצר דמה</string>
+    <string name="sample_product_price">$19.99</string>
+    <string name="brand_lamay">מותג: למאי</string>
+    <string name="sample_size"> 42 גברים</string>
+    <string name="brand_air_jordan">אייר ג\'ורדן</string>
+    <string name="colors_format">צבעים: %1$s</string>
+    <string name="color_red">אדום</string>
+    <string name="color_blue">כחול</string>
+    <string name="color_green">ירוק</string>
+    <string name="color_black">שחור</string>
+    <string name="color_white">לבן</string>
+    <string name="brand_nike_air">נייק אייר</string>
+    <string name="checkout">לתשלום</string>
+    <string name="your_bag_title">העגלה שלך</string>
+    <string name="back">חזרה</string>
+    <string name="confirm_purchase">אישור רכישה</string>
+    <string name="air_jordan_1_mid_banned_2020">נעלי אייר ג\'ורדן מיד דגם באנד 2020</string>
+    <string name="air_jordan_1_mid_white_black_royal">נעלי אייר ג\'ורדן מיד דגם לבן שחור ורויאל</string>
+    <string name="air_jordan_1_retro_high_og_dark_marina_blue">נעלי אייר ג\'ורדן גבוה דגם רטרו שחור וכחול מרינה</string>
+    <string name="nike_air_force_1_ultra_flyknit_low_vapor_green">נעלי נייק אייר נמוכות דגם פלייניט וייפור ירוק</string>
+    <string name="dollars_0_00">$0.00</string>
+    <string name="nike_dunk_high_game_royal">נעלי נייק אייר דאנק גבוהות דגם לבן וכחול רויאל</string>
+    <string name="filter_nike_only">הצג רק נייק</string>
+    <string name="sort_label">מיון</string>
+    <string name="max_price_label">מחיר מירבי</string>
+    <string name="search_hint">חיפוש…</string>
+    <string name="price_format">מחיר: $%1$.2f</string>
+    <string name="empty_cart">העגלה ריקה</string>
+    <string name="added_to_bag">%1$s נוסף לעגלה</string>
+    <string name="removed_from_bag">%1$s הוסר מהעגלה</string>
+    <string name="dialog_remove_title">הסרת מוצר</string>
+    <string name="dialog_remove_message">האם להסיר את %1$s מהעגלה?</string>
+    <string name="keep_item">השאר</string>
+    <string name="remove_item">הסר</string>
+    <string name="purchase_confirmed">הרכישה אושרה! העגלה נוקתה.</string>
+    <string name="total_0_00">מחיר: $0.00</string>
+    <string name="size_format">מידה: %1$s</string>
+    <string name="title">שם</string>
+    <string name="price_up">מחיר ↑</string>
+    <string name="price_down">מחיר ↓</string>
+    <string name="nike">נייק</string>
+    <string name="confirm">אישור</string>
+    <string name="cancel">ביטול</string>
+    <string name="nothing_to_confirm_title">אין מה לאשר</string>
+    <string name="empty_cart_message">העגלה שלך ריקה</string>
+    <string name="purchase_confirm_message">אתה עומד לרכוש %1$s בסכום כולל של ‎$%2$.2f.</string>
+    <string name="total_format">סה״כ: ‎$%1$.2f</string>
+    <string name="size_label">מידה:</string>
+    <string name="sample_size2">42.5 גברים</string>
+    <string name="sample_size3">41 גברים</string>
+    <string name="color_grey">אפור</string>
+    <string name="new_balance_327_moonbeam_classic_burgundy">נעלי ניו באלנס דגם 327 בצבע בורדו</string>
+    <string name="new_balance_550_white_green">נעלי ניו באלנס דגם 550 בצבע לבן וירוק</string>
+    <string name="adidas_samba_og_cloud_white_core_black">נעלי אדידס סמבה בצבע לבן ושחור</string>
+    <string name="adidas_ultra_boost_10_dna_grey">נעלי אדידס אולטרה בוסט 10 בצבע אפור</string>
+
+</resources>
